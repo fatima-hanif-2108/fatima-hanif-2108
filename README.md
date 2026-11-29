@@ -37,17 +37,13 @@ const fatima = {
 
 ### 🌐 Portfolio
 
-<a href="https://github.com/fatima-hanif-2108/Portfolio">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=fatima-hanif-2108&repo=Portfolio&theme=nord&border_color=88c0d0&title_color=88c0d0&text_color=88c0d0&icon_color=88c0d0" alt="Portfolio repo card" />
-</a>
-
-My personal portfolio website. It shows my projects, my skills, and how to contact me.
-
 <p align="center">
   <a href="https://portfolio-blue-beta-92.vercel.app/">
     <img src="assets/portfolio.png" alt="Portfolio screenshot" width="85%" />
   </a>
 </p>
+
+My personal portfolio website. It shows my projects, my skills, and how to contact me.
 
 | Layer | Technology |
 |-------|------------|
@@ -59,17 +55,13 @@ My personal portfolio website. It shows my projects, my skills, and how to conta
 
 ### 🛒 CSS-Amazon-Clone
 
-<a href="https://github.com/fatima-hanif-2108/CSS-Amazon-Clone">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=fatima-hanif-2108&repo=CSS-Amazon-Clone&theme=nord&border_color=88c0d0&title_color=88c0d0&text_color=88c0d0&icon_color=88c0d0" alt="CSS-Amazon-Clone repo card" />
-</a>
-
-A front-end clone of the Amazon website. I built it to practice page layout and CSS styling.
-
 <p align="center">
   <a href="https://css-amazon-project.vercel.app/">
     <img src="assets/css-amazon-clone.png" alt="CSS-Amazon-Clone screenshot" width="85%" />
   </a>
 </p>
+
+A front-end clone of the Amazon website. I built it to practice page layout and CSS styling.
 
 | Layer | Technology |
 |-------|------------|
