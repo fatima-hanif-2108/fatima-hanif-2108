@@ -89,6 +89,21 @@ A front-end clone of the Amazon website. I built it to practice page layout and 
 
 ---
 
+## 🎓 Certifications
+
+### CodeAlpha - C++ Programming Virtual Internship
+*20 October 2026 to 20 November 2026*
+
+<p align="center">
+  <img src="codealpha-certificate.png" alt="CodeAlpha C++ Programming Internship Certificate" width="80%" />
+</p>
+
+<p align="center">
+  <img src="codealpha-recommendation-letter.png" alt="CodeAlpha Letter of Recommendation" width="50%" />
+</p>
+
+---
+
 ## 📊 GitHub Stats
 
 <p align="center">
