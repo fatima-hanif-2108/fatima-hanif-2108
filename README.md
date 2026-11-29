@@ -39,7 +39,7 @@ const fatima = {
 
 <p align="center">
   <a href="https://portfolio-blue-beta-92.vercel.app/">
-    <img src="assets/portfolio.png" alt="Portfolio screenshot" width="85%" />
+    <img src="portfolio.png" alt="Portfolio screenshot" width="85%" />
   </a>
 </p>
 
@@ -57,7 +57,7 @@ My personal portfolio website. It shows my projects, my skills, and how to conta
 
 <p align="center">
   <a href="https://css-amazon-project.vercel.app/">
-    <img src="assets/css-amazon-clone.png" alt="CSS-Amazon-Clone screenshot" width="85%" />
+    <img src="css-amazon-clone.png" alt="CSS-Amazon-Clone screenshot" width="85%" />
   </a>
 </p>
 
