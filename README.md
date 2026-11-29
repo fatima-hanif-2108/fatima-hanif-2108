@@ -43,6 +43,12 @@ const fatima = {
 
 My personal portfolio website. It shows my projects, my skills, and how to contact me.
 
+<p align="center">
+  <a href="https://portfolio-blue-beta-92.vercel.app/">
+    <img src="assets/portfolio.png" alt="Portfolio screenshot" width="85%" />
+  </a>
+</p>
+
 | Layer | Technology |
 |-------|------------|
 | Structure | HTML |
@@ -58,6 +64,12 @@ My personal portfolio website. It shows my projects, my skills, and how to conta
 </a>
 
 A front-end clone of the Amazon website. I built it to practice page layout and CSS styling.
+
+<p align="center">
+  <a href="https://css-amazon-project.vercel.app/">
+    <img src="assets/css-amazon-clone.png" alt="CSS-Amazon-Clone screenshot" width="85%" />
+  </a>
+</p>
 
 | Layer | Technology |
 |-------|------------|
